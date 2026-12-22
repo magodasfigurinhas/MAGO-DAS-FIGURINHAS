@@ -1,0 +1,30 @@
+# Sistema e configurações locais
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Editores e ambientes locais
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.log
+
+# Dependências e artefatos de build
+node_modules/
+dist/
+build/
+coverage/
+
+# Credenciais e configuração privada
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Cópia local duplicada do projeto
+mago-das-figurinhas/
