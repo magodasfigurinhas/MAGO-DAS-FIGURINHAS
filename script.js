@@ -57,9 +57,10 @@ function detailScreen(pack, type) {
 
 document.querySelectorAll('.magic-card').forEach(card => {
   const pack = { name: card.dataset.pack, count: card.dataset.count, price: card.dataset.price };
-  card.addEventListener('click', () => choiceScreen(pack));
-  card.addEventListener('keydown', event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); choiceScreen(pack); } });
-  card.querySelector('.preview-button').addEventListener('click', event => { event.stopPropagation(); previewScreen(pack); });
+  const comingSoon = card.classList.contains('coming-pack');
+  if (!comingSoon) card.addEventListener('click', () => choiceScreen(pack));
+  if (!comingSoon) card.addEventListener('keydown', event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); choiceScreen(pack); } });
+  card.querySelector('.preview-button')?.addEventListener('click', event => { event.stopPropagation(); previewScreen(pack); });
 });
 
 document.querySelectorAll('.buy-pack, .open-checkout').forEach(button => button.addEventListener('click', () => { const pack = button.dataset.pack; const message = pack ? `Olá! Quero comprar ${pack}.` : 'Olá! Quero conhecer os packs de figurinhas.'; window.open(`https://wa.me/5588993429711?text=${encodeURIComponent(message)}`, '_blank', 'noopener'); }));
