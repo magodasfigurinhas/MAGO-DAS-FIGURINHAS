@@ -118,6 +118,10 @@
 .mage-crop { inset:0; overflow:hidden; }
 .mage-crop img { position:static; display:block; width:100%; height:100%; max-width:none; object-fit:contain; object-position:center bottom; }
 @media (max-width:540px) {
-  .hero-art { right:0; top:74px; width:36%; height:220px; opacity:.9; }
+  .hero { min-height:365px; }
+  .hero-copy { width:56%; }
+  .hero h1 { font-size:clamp(27px,7.8vw,34px); }
+  .hero-copy>p { font-size:12px; line-height:1.3; }
+  .hero-art { right:-2px; top:58px; width:50%; height:285px; opacity:.92; }
   .mage-crop img { width:100%; height:100%; }
 }
