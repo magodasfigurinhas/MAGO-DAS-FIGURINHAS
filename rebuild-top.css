@@ -113,3 +113,11 @@
   .hero-art { right:-4px; top:72px; width:35%; height:220px; opacity:.78; }
   .mage-crop img { width:230px; top:0; left:calc(50% - 115px); }
 }
+
+/* Keep the transparent mage illustration fully visible at every breakpoint. */
+.mage-crop { inset:0; overflow:hidden; }
+.mage-crop img { position:static; display:block; width:100%; height:100%; max-width:none; object-fit:contain; object-position:center bottom; }
+@media (max-width:540px) {
+  .hero-art { right:0; top:74px; width:36%; height:220px; opacity:.9; }
+  .mage-crop img { width:100%; height:100%; }
+}
