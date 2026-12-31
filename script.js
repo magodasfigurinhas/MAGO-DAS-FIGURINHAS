@@ -80,3 +80,15 @@ const menu = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.nav');
 menu.addEventListener('click', () => { const open = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', open); });
 nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => nav.classList.remove('open')));
+
+document.querySelectorAll('.socials').forEach(group => {
+  if (group.querySelector('.x-social-link')) return;
+  const link = document.createElement('a');
+  link.className = 'x-social-link';
+  link.href = 'https://x.com/magodasfigs';
+  link.target = '_blank';
+  link.rel = 'noopener';
+  link.setAttribute('aria-label', 'X (Twitter)');
+  link.innerHTML = '<svg class="x-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4.2l3.1 4.3L16 4h3l-5.3 6.1L19.5 20h-4.2l-3.5-4.8L7.5 20h-3l5.7-6.6L5 4Z"/></svg>';
+  group.appendChild(link);
+});

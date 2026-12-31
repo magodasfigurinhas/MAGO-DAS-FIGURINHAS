@@ -91,3 +91,18 @@
   .mage-crop { overflow: hidden; }
   .mage-crop img { width: 460px; top: 0; left: calc(50% - 230px); }
 }
+
+/* Compact mobile first fold: keep the artwork beside the copy. */
+@media (max-width: 540px) {
+  .hero { display:block; position:relative; min-height:360px; padding:24px 15px 22px; overflow:hidden; }
+  .hero-copy { position:relative; z-index:2; width:70%; }
+  .hero h1 { font-size:clamp(30px, 8.8vw, 38px); line-height:.96; }
+  .hero-copy>p { font-size:14px; line-height:1.35; margin:12px 0 0; }
+  .hero-stats { flex-wrap:wrap; gap:8px; margin:15px 0 18px; font-size:10px; }
+  .hero-stats span { max-width:88px; padding-right:8px; }
+  .hero-stats b { font-size:12px; }
+  .hero .primary-button { font-size:12px; padding:12px 13px; gap:8px; white-space:nowrap; }
+  .hero-art { position:absolute; z-index:1; right:-14px; top:54px; width:44%; height:275px; margin:0; opacity:.92; pointer-events:none; }
+  .mage-crop { overflow:hidden; border-radius:0; }
+  .mage-crop img { width:390px; top:-8px; left:calc(50% - 195px); }
+}
