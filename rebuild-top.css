@@ -106,3 +106,10 @@
   .mage-crop { overflow:hidden; border-radius:0; }
   .mage-crop img { width:390px; top:-8px; left:calc(50% - 195px); }
 }
+
+@media (max-width: 540px) {
+  .hero { min-height:340px; padding-top:22px; padding-bottom:18px; }
+  .hero-copy { width:68%; }
+  .hero-art { right:-4px; top:72px; width:35%; height:220px; opacity:.78; }
+  .mage-crop img { width:230px; top:0; left:calc(50% - 115px); }
+}
